@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shree Ram Bhardwaj — Full Stack Developer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body>
+
+    <!-- Custom cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- NAV -->
+    <header id="site-header">
+      <nav class="navbar">
+        <div class="logo">
+          <div class="logo-mark">SR</div>
+          <span class="logo-text">Shree Ram</span>
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#certifications" class="nav-link">Certs</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button id="theme-toggle" aria-label="Toggle theme">
+            <i data-lucide="sun" class="theme-icon-sun"></i>
+            <i data-lucide="moon" class="theme-icon-moon"></i>
+          </button>
+          <button id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ═══════════════ HERO ═══════════════ -->
+      <section id="home" class="hero">
+        <div class="hero-bg">
+          <div class="hero-orb orb-1"></div>
+          <div class="hero-orb orb-2"></div>
+          <div class="hero-grid"></div>
+        </div>
+
+        <div class="hero-content">
+          <div class="hero-text" data-animate="slide-up">
+            <div class="hero-badge">
+              <span class="badge-dot"></span>
+              Available for opportunities
+            </div>
+            <h1 class="hero-name">
+              <span class="name-line">Shree Ram</span>
+              <span class="name-line accent-line">Bhardwaj</span>
+            </h1>
+            <div class="hero-role">
+              <div class="role-bar"></div>
+              <span>Full Stack Developer</span>
+            </div>
+            <p class="hero-bio">
+              Passionate about building responsive, scalable web applications.
+              Bridging elegant interfaces with robust backend systems —
+              turning ideas into digital realities.
+            </p>
+            <div class="hero-ctas">
+              <a href="#contact" class="btn btn-primary">
+                <i data-lucide="send"></i>
+                Let's Connect
+              </a>
+              <a href="#projects" class="btn btn-ghost">
+                View My Work
+                <i data-lucide="arrow-right"></i>
+              </a>
+            </div>
+
+            <div class="hero-stats">
+              <div class="stat">
+                <span class="stat-n">3+</span>
+                <span class="stat-l">Internships</span>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat">
+                <span class="stat-n">6+</span>
+                <span class="stat-l">Projects</span>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat">
+                <span class="stat-n">6+</span>
+                <span class="stat-l">Certifications</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual" data-animate="fade-in">
+            <div class="profile-frame">
+              <div class="profile-ring ring-outer"></div>
+              <div class="profile-ring ring-inner"></div>
+              <img src="assets/portfolio.jpeg" alt="Shree Ram Bhardwaj" id="hero-img" />
+              <div class="profile-badge-card">
+                <i data-lucide="code-2"></i>
+                <span>MERN Stack</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-scroll-hint">
+          <div class="scroll-line"></div>
+          <span>scroll</span>
+        </div>
+      </section>
+
+      <!-- ═══════════════ ABOUT ═══════════════ -->
+      <section class="about-section" id="about">
+        <div class="section-header" data-animate="slide-up">
+          <span class="section-eyebrow">01 — About</span>
+          <h2 class="section-title">Who Am I?</h2>
+        </div>
+
+        <div class="about-container">
+          <div class="about-left" data-animate="slide-right">
+            <div class="about-img-frame">
+              <img src="assets/aboutimage.jpeg" alt="Shree Ram Bhardwaj" />
+              <div class="about-img-accent"></div>
+            </div>
+          </div>
+
+          <div class="about-right" data-animate="slide-left">
+            <p class="about-text">
+              I'm <strong>Shree Ram Bhardwaj</strong>, a dedicated Full Stack Developer who
+              enjoys creating elegant and functional websites and applications. I build
+              intuitive user interfaces and strong backend services, turning ideas into
+              polished digital products.
+            </p>
+            <p class="about-text">
+              My goal is to merge creativity with clean, efficient code to deliver great user
+              experiences — from pixel-perfect UIs to scalable APIs.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <i data-lucide="map-pin"></i>
+                <span>Jaipur, Rajasthan, India</span>
+              </div>
+              <div class="highlight-item">
+                <i data-lucide="graduation-cap"></i>
+                <span>B.Tech — Poornima Institute Of Engineering & Technology</span>
+              </div>
+              <div class="highlight-item">
+                <i data-lucide="layers"></i>
+                <span>MERN Stack · Java · Python</span>
+              </div>
+            </div>
+
+            <a href="assets/resume.pdf" download class="btn btn-primary" style="margin-top:2rem; width:fit-content;">
+              <i data-lucide="download"></i>
+              Download Resume
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════ SKILLS ═══════════════ -->
+      <section id="skills" class="skills-section">
+        <div class="section-header" data-animate="slide-up">
+          <span class="section-eyebrow">02 — Skills</span>
+          <h2 class="section-title">Technical Arsenal</h2>
+        </div>
+
+        <div class="skills-container">
+          <div class="skill-category" data-animate="slide-up" data-delay="0">
+            <div class="category-label">Web Development</div>
+            <div class="skills-grid">
+              <div class="skill-pill">
+                <img src="https://cdn.simpleicons.org/html5" alt="HTML5" />
+                <span>HTML</span>
+                <div class="skill-level advanced">Advanced</div>
+              </div>
+              <div class="skill-pill">
+                <img src="https://cdnjs.cloudflare.com/ajax/libs/ionicons/5.1.0/svg/logo-css3.svg" alt="CSS3" />
+                <span>CSS</span>
+                <div class="skill-level advanced">Advanced</div>
+              </div>
+              <div class="skill-pill">
+                <img src="https://cdn.simpleicons.org/javascript" alt="JavaScript" />
+                <span>JavaScript</span>
+                <div class="skill-level mid">Intermediate</div>
+              </div>
+              <div class="skill-pill">
+                <img src="https://img.icons8.com/color/48/react-native.png" alt="React" />
+                <span>React</span>
+                <div class="skill-level basic">Basic</div>
+              </div>
+              <div class="skill-pill">
+                <img src="https://img.icons8.com/color/48/nodejs.png" alt="Node.js" />
+                <span>Node.js</span>
+                <div class="skill-level mid">Intermediate</div>
+              </div>
+              <div class="skill-pill">
+                <img src="https://cdn.simpleicons.org/bootstrap" alt="Bootstrap" />
+                <span>Bootstrap</span>
+                <div class="skill-level mid">Intermediate</div>
+              </div>
+              <div class="skill-pill">
+                <img src="https://img.icons8.com/color/48/tailwind_css.png" alt="Tailwind" />
+                <span>Tailwind</span>
+                <div class="skill-level basic">Basic</div>
+              </div>
+              <div class="skill-pill">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Expressjs.png" alt="Express.js" />
+                <span>Express.js</span>
+                <div class="skill-level basic">Basic</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category" data-animate="slide-up" data-delay="100">
+            <div class="category-label">Languages & Tools</div>
+            <div class="skills-grid">
+              <div class="skill-pill">
+                <img src="https://cdn.simpleicons.org/c" alt="C" />
+                <span>C</span>
+                <div class="skill-level advanced">Advanced</div>
+              </div>
+              <div class="skill-pill">
+                <img src="https://cdn.simpleicons.org/cplusplus" alt="C++" />
+                <span>C++</span>
+                <div class="skill-level mid">Intermediate</div>
+              </div>
+              <div class="skill-pill">
+                <img src="https://img.icons8.com/color/48/python.png" alt="Python" />
+                <span>Python</span>
+                <div class="skill-level basic">Basic</div>
+              </div>
+              <div class="skill-pill">
+                <img src="https://img.icons8.com/external-flaticons-lineal-color-flat-icons/64/external-algorithm-computer-programming-flaticons-lineal-color-flat-icons.png" alt="DSA" />
+                <span>DSA</span>
+                <div class="skill-level mid">Intermediate</div>
+              </div>
+              <div class="skill-pill">
+                <img src="https://cdn.simpleicons.org/mongodb" alt="MongoDB" />
+                <span>MongoDB</span>
+                <div class="skill-level basic">Basic</div>
+              </div>
+              <div class="skill-pill">
+                <img src="https://img.icons8.com/color/48/java-coffee-cup-logo.png" alt="Java" />
+                <span>Java</span>
+                <div class="skill-level basic">Basic</div>
+              </div>
+              <div class="skill-pill">
+                <img src="https://img.icons8.com/color/48/mysql-logo.png" alt="SQL" />
+                <span>SQL</span>
+                <div class="skill-level basic">Basic</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tech Marquee -->
+        <div class="tech-marquee" data-animate="fade-in">
+          <div class="marquee-label">Also works with</div>
+          <div class="marquee-track">
+            <div class="marquee-inner">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" /><span>GitHub</span>
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" /><span>Git</span>
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" /><span>Figma</span>
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" /><span>VS Code</span>
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" /><span>Docker</span>
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" /><span>Linux</span>
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" alt="NPM" /><span>NPM</span>
+              <!-- duplicate for seamless loop -->
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" /><span>GitHub</span>
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" /><span>Git</span>
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" /><span>Figma</span>
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" /><span>VS Code</span>
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" /><span>Docker</span>
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" /><span>Linux</span>
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" alt="NPM" /><span>NPM</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════ EXPERIENCE ═══════════════ -->
+      <section id="experience" class="experience-section">
+        <div class="section-header" data-animate="slide-up">
+          <span class="section-eyebrow">03 — Experience</span>
+          <h2 class="section-title">Professional Journey</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-line"></div>
+
+          <div class="timeline-item" data-animate="slide-right">
+            <div class="timeline-dot">
+              <i data-lucide="monitor"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="tl-date">May 2024 – Jun 2024</span>
+                <span class="tl-type">Internship</span>
+              </div>
+              <h3 class="tl-role">Front-End Intern</h3>
+              <h4 class="tl-company">SystArc Technologies</h4>
+              <p>Worked on responsive UI components, designed web pages with HTML, CSS & JS. Collaborated closely with UI/UX designers to bring designs to life.</p>
+              <div class="tl-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item right" data-animate="slide-left">
+            <div class="timeline-dot">
+              <i data-lucide="server"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="tl-date">Jul 2024 – Aug 2024</span>
+                <span class="tl-type">Internship</span>
+              </div>
+              <h3 class="tl-role">Java Development Intern</h3>
+              <h4 class="tl-company">Moonstack Pvt. Ltd.</h4>
+              <p>Built REST APIs, handled backend operations, and worked on Spring Boot microservices architecture for production services.</p>
+              <div class="tl-tags">
+                <span>Java</span><span>Spring Boot</span><span>MySQL</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-animate="slide-right">
+            <div class="timeline-dot">
+              <i data-lucide="layers"></i>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="tl-date">Sep 2024 – Dec 2024</span>
+                <span class="tl-type">Internship</span>
+              </div>
+              <h3 class="tl-role">Full Stack Intern</h3>
+              <h4 class="tl-company">Integrated Byte</h4>
+              <p>Handled both frontend and backend using MERN stack. Developed end-to-end features independently, from database schema to UI.</p>
+              <div class="tl-tags">
+                <span>React</span><span>Node.js</span><span>MongoDB</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══════════════ CERTIFICATIONS ═══════════════ -->
+      <section id="certifications" class="cert-section">
+        <div class="section-header" data-animate="slide-up">
+          <span class="section-eyebrow">04 — Certifications</span>
+          <h2 class="section-title">Learning Journey</h2>
+        </div>
+
+        <div class="cert-grid">
+          <div class="cert-card" data-animate="fade-up" data-cert="certificates/dsa.pdf">
+            <div class="cert-accent"></div>
+            <div class="cert-top">
+              <div class="cert-icon-wrap">
+                <i data-lucide="binary"></i>
+              </div>
+              <span class="cert-issuer">Apna College</span>
+            </div>
+            <h3>Data Structures & Algorithms</h3>
+            <p>Arrays, linked lists, trees, graphs, and sorting algorithms — the engineering foundations.</p>
+            <div class="cert-footer">
+              <span class="cert-date"><i data-lucide="calendar"></i> Jan–Apr 2025</span>
+              <button class="cert-btn" data-cert="certificates/dsa.pdf">View →</button>
+            </div>
+          </div>
+
+          <div class="cert-card" data-animate="fade-up" data-delay="80">
+            <div class="cert-accent"></div>
+            <div class="cert-top">
+              <div class="cert-icon-wrap">
+                <i data-lucide="box"></i>
+              </div>
+              <span class="cert-issuer">NPTEL</span>
+            </div>
+            <h3>Object Oriented Programming</h3>
+            <p>Classes, inheritance, polymorphism, encapsulation — OOP fundamentals in depth.</p>
+            <div class="cert-footer">
+              <span class="cert-date"><i data-lucide="calendar"></i> Jan–Apr 2025</span>
+              <button class="cert-btn" data-cert="certificates/oops.pdf">View →</button>
+            </div>
+          </div>
+
+          <div class="cert-card" data-animate="fade-up" data-delay="160">
+            <div class="cert-accent"></div>
+            <div class="cert-top">
+              <div class="cert-icon-wrap">
+                <i data-lucide="database"></i>
+              </div>
+              <span class="cert-issuer">Coursera</span>
+            </div>
+            <h3>Database Management Systems</h3>
+            <p>Relational databases, normalization, SQL, indexing, and transactions.</p>
+            <div class="cert-footer">
+              <span class="cert-date"><i data-lucide="calendar"></i> Jul 2024</span>
+              <button class="cert-btn" data-cert="certificates/dbms.pdf">View →</button>
+            </div>
+          </div>
+
+          <div class="cert-card" data-animate="fade-up" data-delay="240">
+            <div class="cert-accent"></div>
+            <div class="cert-top">
+              <div class="cert-icon-wrap">
+                <i data-lucide="globe"></i>
+              </div>
+              <span class="cert-issuer">Udemy</span>
+            </div>
+            <h3>Web Development Bootcamp</h3>
+            <p>Full-stack coverage: HTML, CSS, JS, Node.js, MongoDB and more.</p>
+            <div class="cert-footer">
+              <span class="cert-date"><i data-lucide="calendar"></i> Dec 2024</span>
+              <button class="cert-btn" data-cert="certificates/web-dev.pdf">View →</button>
+            </div>
+          </div>
+
+          <div class="cert-card" data-animate="fade-up" data-delay="320">
+            <div class="cert-accent"></div>
+            <div class="cert-top">
+              <div class="cert-icon-wrap">
+                <i data-lucide="terminal"></i>
+              </div>
+              <span class="cert-issuer">Coursera</span>
+            </div>
+            <h3>Python for Everybody</h3>
+            <p>Foundational Python: syntax, data structures, and file handling.</p>
+            <div class="cert-footer">
+              <span class="cert-date"><i data-lucide="calendar"></i> Feb 2025</span>
+              <button class="cert-btn" data-cert="certificates/python.pdf">View →</button>
+            </div>
+          </div>
+
+          <div class="cert-card" data-animate="fade-up" data-delay="400">
+            <div class="cert-accent"></div>
+            <div class="cert-top">
+              <div class="cert-icon-wrap">
+                <i data-lucide="git-branch"></i>
+              </div>
+              <span class="cert-issuer">freeCodeCamp</span>
+            </div>
+            <h3>Git & GitHub Mastery</h3>
+            <p>Version control, branching, merging, and remote collaboration.</p>
+            <div class="cert-footer">
+              <span class="cert-date"><i data-lucide="calendar"></i> Mar 2025</span>
+              <button class="cert-btn" data-cert="certificates/git.pdf">View →</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Cert Modal -->
+      <div id="cert-modal" class="cert-modal">
+        <div class="cert-modal-backdrop"></div>
+        <div class="cert-modal-inner">
+          <button class="cert-close" aria-label="Close">
+            <i data-lucide="x"></i>
+          </button>
+          <iframe id="cert-frame" src="" frameborder="0"></iframe>
+        </div>
+      </div>
+
+      <!-- ═══════════════ PROJECTS ═══════════════ -->
+      <section id="projects" class="project-section">
+        <div class="section-header" data-animate="slide-up">
+          <span class="section-eyebrow">05 — Projects</span>
+          <h2 class="section-title">Best Creations</h2>
+        </div>
+
+        <div class="project-grid">
+
+          <div class="project-card featured" data-animate="fade-up">
+            <div class="project-img">
+              <img src="project_images/wanderlust.png" alt="Wanderlust" />
+              <div class="project-overlay">
+                <span class="project-type">Full Stack</span>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Wanderlust</h3>
+              <p class="project-desc">A full-stack travel booking platform with dynamic listings, user authentication, and seamless destination exploration.</p>
+              <div class="project-tech">
+                <span>Node.js</span><span>Express</span><span>MongoDB</span><span>Bootstrap</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://wanderlust-rtce.onrender.com/listings" target="_blank" class="btn btn-primary btn-sm">
+                  <i data-lucide="external-link"></i> Live Demo
+                </a>
+                <a href="https://github.com/ramk0101/Wanderlust/tree/master" target="_blank" class="btn btn-ghost btn-sm">
+                  <i data-lucide="github"></i> Code
+                </a>
+                <button class="btn btn-icon btn-sm" onclick="navigator.share&&navigator.share({title:'Wanderlust',url:'https://wanderlust-rtce.onrender.com/listings'})">
+                  <i data-lucide="share-2"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-animate="fade-up" data-delay="80">
+            <div class="project-img">
+              <img src="project_images/spotify.jpg" alt="Spotify Clone" />
+              <div class="project-overlay">
+                <span class="project-type">Frontend</span>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Spotify Clone</h3>
+              <p class="project-desc">Responsive music streaming web app mimicking core Spotify features — playback, playlists, and artist profiles.</p>
+              <div class="project-tech">
+                <span>HTML</span><span>CSS</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://spotify-clone-ashen-tau.vercel.app/" target="_blank" class="btn btn-primary btn-sm">
+                  <i data-lucide="external-link"></i> Live Demo
+                </a>
+                <a href="https://github.com/ramk0101/spotify-clone" target="_blank" class="btn btn-ghost btn-sm">
+                  <i data-lucide="github"></i> Code
+                </a>
+                <button class="btn btn-icon btn-sm" onclick="navigator.share&&navigator.share({title:'Spotify Clone',url:'https://spotify-clone-ashen-tau.vercel.app/'})">
+                  <i data-lucide="share-2"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-animate="fade-up" data-delay="160">
+            <div class="project-img">
+              <img src="project_images/pixvault.jpg" alt="PixVault" />
+              <div class="project-overlay">
+                <span class="project-type">API Integration</span>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>PixVault</h3>
+              <p class="project-desc">An endless vault of high-quality images curated from across the internet via API integration.</p>
+              <div class="project-tech">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://ramk0101.github.io/pixvault/" target="_blank" class="btn btn-primary btn-sm">
+                  <i data-lucide="external-link"></i> Live Demo
+                </a>
+                <a href="https://github.com/ramk0101/pixvault" target="_blank" class="btn btn-ghost btn-sm">
+                  <i data-lucide="github"></i> Code
+                </a>
+                <button class="btn btn-icon btn-sm" onclick="navigator.share&&navigator.share({title:'PixVault',url:'https://ramk0101.github.io/pixvault/'})">
+                  <i data-lucide="share-2"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-animate="fade-up" data-delay="240">
+            <div class="project-img">
+              <img src="project_images/simon says.jpg" alt="Simon Says" />
+              <div class="project-overlay">
+                <span class="project-type">Interactive Game</span>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Simon Says Game</h3>
+              <p class="project-desc">Test your memory with this colorful Simon Says game! Repeat light & sound patterns to climb the levels.</p>
+              <div class="project-tech">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://ramk0101.github.io/simon-says/" target="_blank" class="btn btn-primary btn-sm">
+                  <i data-lucide="external-link"></i> Live Demo
+                </a>
+                <a href="https://github.com/ramk0101/simon-says" target="_blank" class="btn btn-ghost btn-sm">
+                  <i data-lucide="github"></i> Code
+                </a>
+                <button class="btn btn-icon btn-sm" onclick="navigator.share&&navigator.share({title:'Simon Says',url:'https://ramk0101.github.io/simon-says/'})">
+                  <i data-lucide="share-2"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-animate="fade-up" data-delay="320">
+            <div class="project-img">
+              <img src="project_images/todo.jpg" alt="To Do List" />
+              <div class="project-overlay">
+                <span class="project-type">Productivity App</span>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>To Do List</h3>
+              <p class="project-desc">Stay organized with this sleek task manager. Add, check off, and manage daily tasks with ease.</p>
+              <div class="project-tech">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://todolist-red-psi.vercel.app/" target="_blank" class="btn btn-primary btn-sm">
+                  <i data-lucide="external-link"></i> Live Demo
+                </a>
+                <a href="https://github.com/ramk0101/To-do-list" target="_blank" class="btn btn-ghost btn-sm">
+                  <i data-lucide="github"></i> Code
+                </a>
+                <button class="btn btn-icon btn-sm" onclick="navigator.share&&navigator.share({title:'To Do List',url:'https://todolist-red-psi.vercel.app/'})">
+                  <i data-lucide="share-2"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-animate="fade-up" data-delay="400">
+            <div class="project-img">
+              <img src="project_images/portfolio.png" alt="Portfolio" />
+              <div class="project-overlay">
+                <span class="project-type">Personal Site</span>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Portfolio</h3>
+              <p class="project-desc">A modern, responsive portfolio built with pure HTML, CSS, and JavaScript — the site you're looking at!</p>
+              <div class="project-tech">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://portfolio-u4hz.onrender.com" target="_blank" class="btn btn-primary btn-sm">
+                  <i data-lucide="external-link"></i> Live Demo
+                </a>
+                <a href="https://github.com/ramk0101/portfolio" target="_blank" class="btn btn-ghost btn-sm">
+                  <i data-lucide="github"></i> Code
+                </a>
+                <button class="btn btn-icon btn-sm" onclick="navigator.share&&navigator.share({title:'Portfolio',url:'https://portfolio-u4hz.onrender.com'})">
+                  <i data-lucide="share-2"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- ═══════════════ CONTACT ═══════════════ -->
+      <section class="contact-section" id="contact">
+        <div class="section-header" data-animate="slide-up">
+          <span class="section-eyebrow">06 — Contact</span>
+          <h2 class="section-title">Let's Talk</h2>
+          <p class="section-desc">Open to opportunities, collaborations, and good conversations.</p>
+        </div>
+
+        <div class="contact-grid">
+          <a class="contact-card" href="https://wa.me/918092181680" target="_blank" data-animate="fade-up">
+            <div class="contact-icon-wrap whatsapp">
+              <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp" />
+            </div>
+            <div class="contact-info">
+              <h3>WhatsApp</h3>
+              <p>+91 80921 81680</p>
+            </div>
+            <i data-lucide="arrow-up-right" class="contact-arrow"></i>
+          </a>
+
+          <a class="contact-card" href="mailto:shreeramk0101@gmail.com" data-animate="fade-up" data-delay="80">
+            <div class="contact-icon-wrap email">
+              <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" />
+            </div>
+            <div class="contact-info">
+              <h3>Email</h3>
+              <p>shreeramk0101@gmail.com</p>
+            </div>
+            <i data-lucide="arrow-up-right" class="contact-arrow"></i>
+          </a>
+
+          <a class="contact-card" href="https://www.linkedin.com/in/" target="_blank" data-animate="fade-up" data-delay="160">
+            <div class="contact-icon-wrap linkedin">
+              <img src="https://cdn-icons-png.flaticon.com/512/3536/3536505.png" alt="LinkedIn" />
+            </div>
+            <div class="contact-info">
+              <h3>LinkedIn</h3>
+              <p>Shree Ram Kumar</p>
+            </div>
+            <i data-lucide="arrow-up-right" class="contact-arrow"></i>
+          </a>
+
+          <a class="contact-card" href="https://github.com/ramk0101" target="_blank" data-animate="fade-up" data-delay="240">
+            <div class="contact-icon-wrap github">
+              <img src="https://cdn-icons-png.flaticon.com/512/733/733553.png" alt="GitHub" />
+            </div>
+            <div class="contact-info">
+              <h3>GitHub</h3>
+              <p>@ramk0101</p>
+            </div>
+            <i data-lucide="arrow-up-right" class="contact-arrow"></i>
+          </a>
+        </div>
+
+        <div class="contact-bottom" data-animate="fade-up">
+          <div class="contact-map">
+            <div class="map-label"><i data-lucide="map-pin"></i> Jaipur, Rajasthan, India</div>
+           <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d576.8281070593132!2d75.84422947988838!3d26.765736707518254!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396dc90058ec6f7f%3A0xe3277c7b3ef9d666!2sSHREE%20DEV%20BOYS%20HOSTEL%20AND%20PG!5e1!3m2!1sen!2sin!4v1780566476425!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+
+          <div class="contact-form-card">
+            <h3>Send a Message</h3>
+            <form action="https://formspree.io/f/xovwobza" method="post" class="contact-form">
+              <div class="form-group">
+                <input type="text" placeholder="Your Name" name="name" required />
+              </div>
+              <div class="form-group">
+                <input type="email" placeholder="Your Email" name="email" required />
+              </div>
+              <div class="form-group">
+                <textarea placeholder="Your Message..." rows="5" name="message"></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                Send Message <i data-lucide="send"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <p>Crafted with <span class="heart">♥</span> by <strong>Shree Ram Bhardwaj</strong></p>
+        <p class="footer-copy">© 2025 — All rights reserved</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
